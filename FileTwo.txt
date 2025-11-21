@@ -1,1 +1,2 @@
 this is my second file the in folder named One which in current under tracking
+writing the content in file two after commit both the files 
